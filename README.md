@@ -1,4 +1,4 @@
-🧮 DIY 13 – Multiplication Table
+🧮 DIY 13 – Multiplication Table 
 
 Description:
 This program takes a number as input from the user and displays its multiplication table from 1 to 10. It helped me understand the use of loops, user input, and basic arithmetic operations in Java.
